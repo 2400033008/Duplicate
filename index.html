@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedConnect Pro - Enterprise Healthcare Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-stethoscope"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">MedConnect</span>
+                    <span class="brand-tagline">Pro</span>
+                </div>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#" onclick="showPage('home')" class="nav-link">Home</a>
+                <a href="#" onclick="showPage('login')" class="nav-link" id="loginNav">Login</a>
+                <a href="#" onclick="showPage('register')" class="nav-link" id="registerNav">Register</a>
+                <a href="#" onclick="logout()" class="nav-link" id="logoutNav" style="display:none;">Logout</a>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <div id="homePage" class="page active">
+        <header class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Award-Winning Healthcare Platform</span>
+                    </div>
+                    <h1>The Future of <span class="gradient-text">Healthcare</span> is Here</h1>
+                    <p class="hero-subtitle">Transform your healthcare delivery with our AI-powered telemedicine platform. Connect patients and providers seamlessly with enterprise-grade security and compliance.</p>
+                    
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <i class="fas fa-video"></i>
+                            <span>4K Video Calls</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-shield-check"></i>
+                            <span>HIPAA Compliant</span>
+                        </div>
+                        <div class="hero-feature">
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Support</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="showPage('register')">
+                            <i class="fas fa-play"></i>
+                            Start Your Journey
+                        </button>
+                        <button class="btn btn-secondary" onclick="showPage('login')">
+                            <i class="fas fa-user-md"></i>
+                            Provider Access
+                        </button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Active Users</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">1M+</span>
+                            <span class="stat-label">Consultations</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Uptime SLA</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="hero-dashboard">
+                        <div class="dashboard-header">
+                            <div class="dashboard-nav">
+                                <div class="nav-dot active"></div>
+                                <div class="nav-dot"></div>
+                                <div class="nav-dot"></div>
+                            </div>
+                            <div class="dashboard-title">Healthcare Dashboard</div>
+                        </div>
+                        <div class="dashboard-content">
+                            <div class="dashboard-card">
+                                <div class="card-icon video">
+                                    <i class="fas fa-video"></i>
+                                </div>
+                                <div class="card-info">
+                                    <h4>Video Consultation</h4>
+                                    <p>HD Quality • Secure</p>
+                                </div>
+                            </div>
+                            <div class="dashboard-card">
+                                <div class="card-icon prescription">
+                                    <i class="fas fa-prescription"></i>
+                                </div>
+                                <div class="card-info">
+                                    <h4>E-Prescriptions</h4>
+                                    <p>Digital • Instant</p>
+                                </div>
+                            </div>
+                            <div class="dashboard-card">
+                                <div class="card-icon records">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="card-info">
+                                    <h4>Analytics</h4>
+                                    <p>Real-time • Insights</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <section class="solutions">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Solutions</span>
+                    <h2>Everything You Need for Modern Healthcare</h2>
+                    <p>Comprehensive tools designed for healthcare professionals and patients</p>
+                </div>
+                
+                <div class="solutions-grid">
+                    <div class="solution-card main">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <h3>Telemedicine Platform</h3>
+                        </div>
+                        <p>Complete virtual care solution with HD video, secure messaging, and integrated workflows</p>
+                        <div class="solution-features">
+                            <span class="feature-tag">4K Video</span>
+                            <span class="feature-tag">Screen Share</span>
+                            <span class="feature-tag">Recording</span>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-prescription-bottle"></i>
+                            </div>
+                            <h3>Digital Prescriptions</h3>
+                        </div>
+                        <p>Smart prescription management with safety checks and pharmacy integration</p>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-chart-pulse"></i>
+                            </div>
+                            <h3>Health Analytics</h3>
+                        </div>
+                        <p>Real-time insights and reporting for better patient outcomes</p>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>Mobile Access</h3>
+                        </div>
+                        <p>Native mobile apps for iOS and Android with full feature parity</p>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-shield-check"></i>
+                            </div>
+                            <h3>Security & Compliance</h3>
+                        </div>
+                        <p>HIPAA-compliant platform with enterprise-grade security</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Healthcare Delivery?</h2>
+                    <p>Join thousands of healthcare providers already using MedConnect Pro</p>
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="showPage('register')">
+                            <i class="fas fa-rocket"></i>
+                            Get Started Free
+                        </button>
+                        <button class="btn btn-outline" onclick="showDemo()">
+                            <i class="fas fa-play-circle"></i>
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="testimonials">
+            <div class="container">
+                <h2>Trusted by Healthcare Leaders</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"MedConnect Pro has revolutionized our patient care delivery. The platform's reliability and ease of use have significantly improved our consultation efficiency."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Dr. Sarah Johnson</h4>
+                                <span>Chief Medical Officer, Metro Health</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"The integrated prescription management and video consultation features have streamlined our workflow tremendously. Highly recommended for any healthcare facility."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Dr. Michael Chen</h4>
+                                <span>Director, City Medical Center</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>MedConnect Pro</span>
+                    </div>
+                    <h2>Healthcare Professional Login</h2>
+                    <p>Access your secure healthcare dashboard</p>
+                </div>
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Login</button>
+                    <div id="loginMessage" class="message"></div>
+                </form>
+                <p>Don't have an account? <a href="#" onclick="showPage('register')">Register here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Page -->
+    <div id="registerPage" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <i class="fas fa-stethoscope"></i>
+                        <span>MedConnect Pro</span>
+                    </div>
+                    <h2>Create Professional Account</h2>
+                    <p>Join our secure healthcare platform</p>
+                </div>
+                <form id="registerForm" onsubmit="handleRegister(event)">
+                    <div class="form-group">
+                        <label for="registerName">Full Name</label>
+                        <input type="text" id="registerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+                        <input type="password" id="registerPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerRole">Role</label>
+                        <select id="registerRole" required>
+                            <option value="">Select Role</option>
+                            <option value="Patient">Patient</option>
+                            <option value="Doctor">Doctor</option>
+                            <option value="Pharmacist">Pharmacist</option>
+                            <option value="Admin">Admin</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Register</button>
+                    <div id="registerMessage" class="message"></div>
+                </form>
+                <p>Already have an account? <a href="#" onclick="showPage('login')">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <div class="dashboard-container">
+            <aside class="sidebar">
+                <div class="user-info">
+                    <i class="fas fa-user-circle"></i>
+                    <div>
+                        <h3 id="userName"></h3>
+                        <p id="userRole"></p>
+                    </div>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="#" onclick="showDashboardSection('overview')" class="nav-item active">
+                        <i class="fas fa-tachometer-alt"></i> Overview
+                    </a>
+                    <a href="#" onclick="showDashboardSection('appointments')" class="nav-item" id="appointmentsNav">
+                        <i class="fas fa-calendar"></i> Appointments
+                    </a>
+                    <a href="#" onclick="showDashboardSection('prescriptions')" class="nav-item" id="prescriptionsNav">
+                        <i class="fas fa-prescription"></i> Prescriptions
+                    </a>
+                    <a href="#" onclick="showDashboardSection('records')" class="nav-item" id="recordsNav">
+                        <i class="fas fa-file-medical"></i> Medical Records
+                    </a>
+                    <a href="#" onclick="showDashboardSection('consultation')" class="nav-item" id="consultationNav">
+                        <i class="fas fa-video"></i> Video Consultation
+                    </a>
+                    <a href="#" onclick="showDashboardSection('users')" class="nav-item" id="usersNav" style="display:none;">
+                        <i class="fas fa-users"></i> User Management
+                    </a>
+                </nav>
+            </aside>
+
+            <main class="main-content">
+                <!-- Overview Section -->
+                <div id="overviewSection" class="dashboard-section active">
+                    <h2>Dashboard Overview</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <i class="fas fa-calendar-check"></i>
+                            <div>
+                                <h3 id="totalAppointments">0</h3>
+                                <p>Total Appointments</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-prescription-bottle"></i>
+                            <div>
+                                <h3 id="totalPrescriptions">0</h3>
+                                <p>Prescriptions</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h3 id="totalUsers">0</h3>
+                                <p>Total Users</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Appointments Section -->
+                <div id="appointmentsSection" class="dashboard-section">
+                    <h2>Appointments</h2>
+                    
+                    <!-- Patient: Book Appointment -->
+                    <div id="bookAppointmentCard" class="card" style="display:none;">
+                        <h3>Book New Appointment</h3>
+                        <form id="appointmentForm" onsubmit="bookAppointment(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="doctorSelect">Select Doctor</label>
+                                    <select id="doctorSelect" required>
+                                        <option value="">Choose a doctor</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appointmentDate">Date</label>
+                                    <input type="date" id="appointmentDate" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="appointmentTime">Time</label>
+                                    <input type="time" id="appointmentTime" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appointmentType">Consultation Type</label>
+                                    <select id="appointmentType" required>
+                                        <option value="">Select type</option>
+                                        <option value="General Consultation">General Consultation</option>
+                                        <option value="Follow-up">Follow-up</option>
+                                        <option value="Emergency">Emergency</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentReason">Reason for Visit</label>
+                                <textarea id="appointmentReason" rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Book Appointment</button>
+                            <div id="appointmentMessage" class="message"></div>
+                        </form>
+                    </div>
+
+                    <!-- Appointments List -->
+                    <div class="card">
+                        <h3>My Appointments</h3>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Patient</th>
+                                        <th>Doctor</th>
+                                        <th>Date</th>
+                                        <th>Time</th>
+                                        <th>Type</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="appointmentsTableBody">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prescriptions Section -->
+                <div id="prescriptionsSection" class="dashboard-section">
+                    <h2>Prescriptions</h2>
+                    
+                    <!-- Doctor: Create Prescription -->
+                    <div id="createPrescriptionCard" class="card" style="display:none;">
+                        <h3>Create New Prescription</h3>
+                        <form id="prescriptionForm" onsubmit="createPrescription(event)">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="prescriptionPatient">Patient</label>
+                                    <select id="prescriptionPatient" required>
+                                        <option value="">Select patient</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prescriptionDate">Date</label>
+                                    <input type="date" id="prescriptionDate" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="medications">Medications</label>
+                                <textarea id="medications" rows="4" placeholder="Enter medications with dosage and instructions" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="prescriptionNotes">Notes</label>
+                                <textarea id="prescriptionNotes" rows="2" placeholder="Additional notes or instructions"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Create Prescription</button>
+                            <div id="prescriptionMessage" class="message"></div>
+                        </form>
+                    </div>
+
+                    <!-- Prescriptions List -->
+                    <div class="card">
+                        <h3>Prescriptions</h3>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Patient</th>
+                                        <th>Doctor</th>
+                                        <th>Date</th>
+                                        <th>Medications</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="prescriptionsTableBody">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medical Records Section -->
+                <div id="recordsSection" class="dashboard-section">
+                    <h2>Medical Records</h2>
+                    
+                    <div class="records-grid">
+                        <div class="card">
+                            <h3>Personal Information</h3>
+                            <div id="personalInfo">
+                                <p><strong>Name:</strong> <span id="patientName"></span></p>
+                                <p><strong>Email:</strong> <span id="patientEmail"></span></p>
+                                <p><strong>Role:</strong> <span id="patientRole"></span></p>
+                            </div>
+                        </div>
+                        
+                        <div class="card">
+                            <h3>Lab Reports</h3>
+                            <button class="btn btn-secondary" onclick="loadLabReports()">Load Sample Reports</button>
+                            <div id="labReports" class="reports-list">
+                                <p>No reports available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Consultation Section -->
+                <div id="consultationSection" class="dashboard-section">
+                    <h2>Video Consultation</h2>
+                    
+                    <div class="consultation-container">
+                        <div class="video-container">
+                            <div class="video-grid">
+                                <div class="video-wrapper">
+                                    <video id="localVideo" autoplay muted></video>
+                                    <div class="video-label">You</div>
+                                </div>
+                                <div class="video-wrapper">
+                                    <video id="remoteVideo" autoplay></video>
+                                    <div class="video-label" id="remoteLabel">Waiting for connection...</div>
+                                </div>
+                            </div>
+                            
+                            <div class="call-controls">
+                                <button id="startCallBtn" class="btn btn-success" onclick="startCall()">
+                                    <i class="fas fa-video"></i> Start Video Call
+                                </button>
+                                <button id="startAudioBtn" class="btn btn-info" onclick="startAudioCall()">
+                                    <i class="fas fa-phone"></i> Start Audio Call
+                                </button>
+                                <button id="endCallBtn" class="btn btn-danger" onclick="endCall()" style="display:none;">
+                                    <i class="fas fa-phone-slash"></i> End Call
+                                </button>
+                                <button id="muteBtn" class="btn btn-secondary" onclick="toggleMute()" style="display:none;">
+                                    <i class="fas fa-microphone"></i> Mute
+                                </button>
+                                <button id="videoToggleBtn" class="btn btn-secondary" onclick="toggleVideo()" style="display:none;">
+                                    <i class="fas fa-video"></i> Video Off
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="consultation-info">
+                            <div class="card">
+                                <h3>Call Information</h3>
+                                <div id="callStatus">Ready to start consultation</div>
+                                <div id="callDuration" style="display:none;">Duration: <span id="duration">00:00</span></div>
+                            </div>
+                            
+                            <div class="card">
+                                <h3>Quick Actions</h3>
+                                <button class="btn btn-primary btn-sm" onclick="shareScreen()">
+                                    <i class="fas fa-desktop"></i> Share Screen
+                                </button>
+                                <button class="btn btn-secondary btn-sm" onclick="takeSnapshot()">
+                                    <i class="fas fa-camera"></i> Take Snapshot
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Management Section (Admin only) -->
+                <div id="usersSection" class="dashboard-section">
+                    <h2>User Management</h2>
+                    <div class="card">
+                        <h3>All Users</h3>
+                        <div class="table-container">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Email</th>
+                                        <th>Role</th>
+                                        <th>Registration Date</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="usersTableBody">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
